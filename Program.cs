@@ -14,6 +14,11 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] gameTitles = { "Rocket League", "Valorant", "League of legend", "Clair obscur expédition33", "GTA IV" };
+        int[] minutesPlayed = { 72000, 60000, 50000, 100000, 18000 };
+        for (int i = 0; i < gameTitles.Length; i++)
+        {
+            Console.WriteLine(gameTitles[i] + "-" + minutesPlayed[i].ToString() + " Minutes jouées.");
+        }
     }
 }
